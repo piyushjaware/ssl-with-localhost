@@ -1,0 +1,3 @@
+run:
+	echo Running the application...
+	sudo python ssl_server.py
